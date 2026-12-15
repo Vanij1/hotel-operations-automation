@@ -1,0 +1,23 @@
+# Credentials and local environment
+.env
+.env.*
+*.key
+.venv/
+venv/
+
+# Operational data — may contain private guest details
+hotel.log
+*.log
+hotel_events.sqlite
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Generated Python/cache/backup files
+__pycache__/
+*.py[cod]
+*.bak
+.DS_Store
+__MACOSX/
